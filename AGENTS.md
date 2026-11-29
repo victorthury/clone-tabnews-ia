@@ -12,3 +12,6 @@ Clone do [TabNews](https://tabnews.com.br), feito para o curso [curso.dev](https
 - `npm run dev`: servidor de desenvolvimento na porta 8000
 - `npm run build`: build de produção
 - `npm run start`: servidor de produção na porta 8000
+- `npm run lint`: verifica o código com o ESLint
+- `npm run format`: formata os arquivos com o Prettier
+- `npm run format:check`: verifica a formatação sem alterar os arquivos
