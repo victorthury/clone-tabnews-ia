@@ -15,3 +15,4 @@ Clone do [TabNews](https://tabnews.com.br), feito para o curso [curso.dev](https
 - `npm run lint`: verifica o código com o ESLint
 - `npm run format`: formata os arquivos com o Prettier
 - `npm run format:check`: verifica a formatação sem alterar os arquivos
+- `npm test`: faz o build, sobe o servidor de produção, roda os testes com o Vitest e desliga o servidor
