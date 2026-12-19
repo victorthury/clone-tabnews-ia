@@ -53,6 +53,10 @@ async function waitForServer(url, server) {
 }
 
 export default async function setup(project) {
+  // O servidor de teste roda em modo produção, em que o Next não lê o
+  // .env.development. Variáveis já definidas no ambiente têm prioridade.
+  process.loadEnvFile(".env.development");
+
   const [code] = await once(runNext(["build"]), "exit");
   if (code !== 0) throw new Error("O build falhou.");
 
