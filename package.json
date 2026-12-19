@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Implementação do https://tabnews.com.br para o curso https://curso.dev utilizando agentes de IA",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest run",
     "dev": "next dev -p 8000",
     "build": "next build",
     "start": "next start -p 8000",
@@ -36,6 +36,7 @@
     "eslint-config-prettier": "^10.1.9",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.1",
+    "vitest": "^5.1.2"
   }
 }
