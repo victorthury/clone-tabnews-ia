@@ -47,8 +47,3 @@ test("GET /api/v1/status retorna os dados do banco de dados", async () => {
     await Promise.all(clients.map((client) => client.end()));
   }
 });
-
-// Teste sem expect de propósito, para testar o CI.
-test("GET /api/v1/status responde", async () => {
-  await fetch(`${baseUrl}/api/v1/status`);
-});
