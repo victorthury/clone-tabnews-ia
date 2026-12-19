@@ -1,16 +1,11 @@
 import { Client } from "pg";
 import { expect, inject, test } from "vitest";
+import { getClientConfig } from "../infra/database.js";
 
 const baseUrl = inject("baseUrl");
 
 async function connect() {
-  const client = new Client({
-    host: process.env.POSTGRES_HOST,
-    port: process.env.POSTGRES_PORT,
-    user: process.env.POSTGRES_USER,
-    password: process.env.POSTGRES_PASSWORD,
-    database: process.env.POSTGRES_DB,
-  });
+  const client = new Client(getClientConfig());
   await client.connect();
   return client;
 }
